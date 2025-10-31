@@ -9,15 +9,15 @@ is_dry_run = False
 
 # CENTRAL CONFIGURATION: single, central dictionary
 CENTRAL_CATEGORIES: Dict[str, List[str]] = {
-    "01_Games": ["steam", "epic", ".lnk", ".exe", "game", "fnaf", "pokemon", "splatoon", "minecraft", "bendy", "persona", "undertale", "anime", "nintendo"],
-    "02_Documents": [".pdf", ".doc", ".docx", ".txt", "resume", "report", "stuff for", "job place", "camscanner", "tax returns", "nintendo file"],
-    "03_Images": [".png", ".jpg", ".jpeg", ".gif", "screenshot", "photo", "wallpaper", "pic", "oc", "my girls", "camera roll", "private pictures"], 
-    "04_Videos": [".mp4", ".mkv", ".mov", "video", "movie", ".webm", "fairytail", "seven deadly sins"],
-    "05_Audio": [".mp3", ".wav", ".flac", "music", "podcast", "sound board", "sound effect"],
-    "06_Archives": [".zip", ".rar", ".7z", ".tar", ".gz"],
-    "07_Applications": [".msi", ".exe", ".app", "installer"],
-    "08_Projects": ["project", "workspace", ".py", ".js", ".java", "texture", "vivid"],
-    "09_Torrents": [".torrent", "torrent"],
+    "01_Games": ["steam", "epic", ".lnk", ".exe", "game", "gog", "itch.io", "ubisoft", "origin"],
+    "02_Documents": [".pdf", ".doc", ".docx", ".txt", "resume", "report", "thesis", ".xls", ".xlsx", ".ppt", ".pptx"],
+    "03_Images": [".png", ".jpg", ".jpeg", ".gif", "screenshot", "photo", "wallpaper", "pic", "camera roll", ".svg", ".bmp", ".tiff", ".raw", ".psd", ".ai"], 
+    "04_Videos": [".mp4", ".mkv", ".mov", "video", "movie", ".webm", ".avi", ".flv", ".wmv"],
+    "05_Audio": [".mp3", ".wav", ".flac", "music", "podcast", "sound board", "sound effect", ".aac", ".ogg", ".m4a"],
+    "06_Archives": [".zip", ".rar", ".7z", ".tar", ".gz", "archive", ".iso", ".dmg"],
+    "07_Applications": [".msi", ".exe", ".app", "installer", "setup", ".dmg", ".deb", ".rpm"],
+    "08_Projects": ["project", "workspace", ".py", ".js", ".java", "texture", "vivid", ".cpp", ".c", ".cs", ".rb", ".go", ".rs", ".html", ".css"],
+    "09_Torrents": [".torrent", "torrent", "seed", "leech"],
     "10_Unsorted": []  # catch-all target
 }
 
